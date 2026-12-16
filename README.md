@@ -94,6 +94,7 @@ Full API, GPU benchmarks, and JAX examples → **[`python/README.md`](python/REA
 | Inverse E(φ,m) | ✓ | ✓ |
 | AGM | ✓ | ✓ |
 | Ellipse arc length | ✓ | ✓ |
+| Riemann ζ(s), ξ(s), Hardy Z(t), Riemann–Siegel θ(t) | — | ✓ |
 | Multi-core CPU | ✓ parfor | ✓ ProcessPoolExecutor |
 | GPU acceleration | ✓ gpuArray | ✓ PyTorch CUDA / JAX |
 | JAX jit / vmap | — | ✓ |

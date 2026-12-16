@@ -59,6 +59,12 @@ AGM:
 
 Applications:
     arclength_ellipse(a, b[, theta0, theta1])
+
+Riemann zeta (not the Jacobi or Weierstrass zeta):
+    zeta(s)                      -> Riemann zeta, real or complex s
+    riemannXi(s)                 -> xi(s), entire, xi(s) = xi(1-s)
+    riemannSiegelTheta(t)        -> theta(t)
+    hardyZ(t)                    -> Z(t), real on the critical line
 """
 
 from .elliptic12         import elliptic12
@@ -77,6 +83,7 @@ from .nome               import nomeq, inversenomeq
 from .inverse            import inverselliptic2
 from .agm                import agm
 from .applications       import arclength_ellipse
+from .riemann            import zeta, riemannXi, riemannSiegelTheta, hardyZ
 
 __all__ = [
     # integrals
@@ -98,4 +105,6 @@ __all__ = [
     "nomeq", "inversenomeq", "inverselliptic2",
     # misc
     "agm", "arclength_ellipse",
+    # Riemann zeta
+    "zeta", "riemannXi", "riemannSiegelTheta", "hardyZ",
 ]
